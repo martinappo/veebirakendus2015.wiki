@@ -4,5 +4,6 @@ Eesmärgid:
 Tavakasutajad saavad otsida erinevaid sportimis- ja trennivõimalusi nii asukohapõhiselt kui ka kategooriapõhiselt (või mõlemat korraga). Parima sobiva spordivõimaluse leidmist soodustavad nt. spordiklubide enda tutvustavad leheküljed ja ka kasutajatepoolsed hinnangud. Samuti saavad kasutajad jagada foorumites omavahel infot, nippe jms.
 
 Nõuded:
-1. Kasutaja saab kaardi pealt otsida ja filtreerida erinevaid sportimisvõimalusi
-2. Spordiklubi saab luua ennast tutvustava kodulehe ja märkida kaardile enda asukoha(d).
+
+. Kasutaja saab kaardi pealt otsida ja filtreerida erinevaid sportimisvõimalusi
+. Spordiklubi saab luua ennast tutvustava kodulehe ja märkida kaardile enda asukoha(d).
