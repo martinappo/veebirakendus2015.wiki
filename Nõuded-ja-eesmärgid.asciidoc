@@ -6,11 +6,13 @@ Tavakasutajad saavad otsida erinevaid sportimis- ja trennivõimalusi nii asukoha
 Nõuded:
 
 Kasutaja saab:
+
 . kaardi pealt otsida ja filtreerida erinevaid sportimisvõimalusi.
 . sisestada erinevaid treenimise kohti (avalikud jõutreeningukohad, jooksurajad jne).
 . tegevusi teha vaid end autentides (facebook, google).
 . hinnata ja kommenteerida spordiklubisid, trennikohti
 
 Spordiklubi saab:
+
 . luua ennast tutvustava lehe ja märkida kaardile enda asukoha(d).
 
