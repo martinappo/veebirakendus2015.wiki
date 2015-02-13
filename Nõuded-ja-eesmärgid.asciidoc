@@ -3,7 +3,7 @@ Siia on loetletud meie projekti esialgsed nõuded ja eesmärgid.
 Eesmärgid:
 Tavakasutajad saavad otsida erinevaid sportimis- ja trennivõimalusi nii asukohapõhiselt kui ka kategooriapõhiselt (või mõlemat korraga). Parima sobiva spordivõimaluse leidmist soodustavad nt. spordiklubide enda tutvustavad leheküljed ja ka kasutajatepoolsed hinnangud. Samuti saavad kasutajad jagada foorumites omavahel infot, nippe jms.
 
-Nõuded:
+*Nõuded:*
 
 Kasutaja saab:
 
