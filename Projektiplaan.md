@@ -8,5 +8,11 @@ Meeskonnas on kõigi liikmete vahel ülesanded jagatud vastavalt tööplaani jä
 # Funktsionaalsed nõuded
 Funktsionaalsed nõuded on kirja pandud [siia dokumenti](https://docs.google.com/document/d/1jHFy60OusAF9TMdBFduPhNaKNZ6YvYyOpWFLRO1gNQY/edit?usp=sharing).
 # Mittefunktsionaalsed nõuded
-
+* Süsteem peaks hakkama saama vähemalt 200 paralleelse kasutajaga
+* Rakenduse hinne Google Page Speed'i testi aluselt peaks olema vähemalt 80 nii mobiili kui ka arvuti vaates
+* Rakendus peab olema skaleeruv erinevatele ekraanisuurustele (alates 320px)
+* Rakendus luuakse PHP keeles kasutades Laravel'i raamistikku
+* Kasutajaliidese ja disain luuakse HTML5, CSS3 standardeid järgides
+* Rakendus peab toetama kõigi tänapäevaste lehitsejate (Chrome, Firefox, Safari, Opera, IE) viimaseid kolme versiooni.
+* Aeg kasutaja poolt tegevuse initseerimise ja serveri vastuse vahel ei tohiks olla rohkem kui 2 sekundit.
 # 
