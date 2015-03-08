@@ -3,6 +3,8 @@
 * Toomas Õunmaa
 * Karl Oskar Lember
 
+Ametlikku projektijuhti pole, ülesanded jagasime kolme peale laiali. Tööd teeb igaüks eraldi, suhtlemine on skypes. Planeeritud on ka etapi jooksul korra kooliväliselt kokku saada, et lahendada tekkinuid probleeme.
+
 #Tehnoloogiad
 * HTML
 * CSS
