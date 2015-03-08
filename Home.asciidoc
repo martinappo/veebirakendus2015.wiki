@@ -1,5 +1,5 @@
 ## Töövõtted ja funktsionaalsused
-
+* Etapp 2[https://github.com/martinappo/veebirakendus2015/wiki/etapp-2]
 ## Projekti ülevaade
 
 https://github.com/martinappo/veebirakendus2015/wiki/N%C3%B5uded-ja-eesm%C3%A4rgid[https://github.com/martinappo/veebirakendus2015/wiki/N%C3%B5uded-ja-eesm%C3%A4rgid]
