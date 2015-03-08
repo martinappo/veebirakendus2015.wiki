@@ -1,3 +1,19 @@
 # Leiatrenn
 
-Esitlus/testkeskkond: http://leiatrenn.crisp.ee/[http://leiatrenn.crisp.ee/]
+## Üldine ülevaade
+
+https://github.com/martinappo/veebirakendus2015/wiki/N%C3%B5uded-ja-eesm%C3%A4rgid[https://github.com/martinappo/veebirakendus2015/wiki/N%C3%B5uded-ja-eesm%C3%A4rgid]
+
+## Mockup'id
+
+https://github.com/martinappo/veebirakendus2015/wiki/Mockupid[https://github.com/martinappo/veebirakendus2015/wiki/Mockupid]
+
+## Esitlus/testkeskkond
+
+http://leiatrenn.crisp.ee/[http://leiatrenn.crisp.ee/]
+
+## Projektiplaan
+
+https://github.com/martinappo/veebirakendus2015/wiki/Projektiplaan[https://github.com/martinappo/veebirakendus2015/wiki/Projektiplaan]
+
+
