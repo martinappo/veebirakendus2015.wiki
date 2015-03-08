@@ -15,4 +15,4 @@ Funktsionaalsed nõuded on kirja pandud [siia dokumenti](https://docs.google.com
 * Kasutajaliidese ja disain luuakse HTML5, CSS3 standardeid järgides
 * Rakendus peab toetama kõigi tänapäevaste lehitsejate (Chrome, Firefox, Safari, Opera, IE) viimaseid kolme versiooni.
 * Aeg kasutaja poolt tegevuse initseerimise ja serveri vastuse vahel ei tohiks olla rohkem kui 2 sekundit.
-# 
+* Rakenduse kood peab olema hästi hallatav ja edasi arendatav.
