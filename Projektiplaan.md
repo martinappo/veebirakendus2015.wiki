@@ -5,6 +5,7 @@
 
 # Tööülesanded
 Meeskonnas on kõigi liikmete vahel ülesanded jagatud vastavalt tööplaani järgi. Tööplaani saab vaadata [sellelt lingilt](https://docs.google.com/spreadsheets/d/1YaupIoAS_NdM-P1JPMzdEtlrN41Qknl6Pn0I_HYzlus/edit?usp=sharing).
+Tööplaani täites on võimalik saada üle 50 punkti. [Punktid](https://docs.google.com/spreadsheets/d/1oz5UQt6d4K-x1HRJ9229RcJ2cNURXqfET5RW6s6zS4g/edit?usp=sharing)
 
 # Funktsionaalsed nõuded
 Funktsionaalsed nõuded on kirja pandud [siia dokumenti](https://docs.google.com/document/d/1jHFy60OusAF9TMdBFduPhNaKNZ6YvYyOpWFLRO1gNQY/edit?usp=sharing).
