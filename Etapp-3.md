@@ -91,3 +91,5 @@
 * **AJAX kasutamine**
 
     _Sisselogimisaknas käib kasutaja ja serveri vaheline suhtlus AJAX'i abil. Kuna saadame ja võtame vastu infot vähesel määral, siis kasutame selleks JSON'i._
+
+    _Kõik ise kirjutatud javascript on resources/js/loginBox.js failis._
