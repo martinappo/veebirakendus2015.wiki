@@ -126,3 +126,9 @@ _Enne muudatusi:_
 ![Aeglane pingdom](https://github.com/martinappo/veebirakendus2015/blob/master/protot%C3%BC%C3%BCp/performance_poor_pingdom.JPG)
 
 _Pärast muudatusi:_
+
+![Kiire google desktop](https://github.com/martinappo/veebirakendus2015/blob/master/protot%C3%BC%C3%BCp/performance_good_google_desktop.JPG)
+
+![Kiire google mobiil](https://github.com/martinappo/veebirakendus2015/blob/master/protot%C3%BC%C3%BCp/performance_good_google_mobile.JPG)
+
+![Kiire pingdom](https://github.com/martinappo/veebirakendus2015/blob/master/protot%C3%BC%C3%BCp/performance_good_pingdom.JPG)
