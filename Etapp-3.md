@@ -1,4 +1,9 @@
 ## Lisatud võtted
+
+### Tehnilised võtted
+
+***
+
 * **Andmebaasi salvestamine:** 
 
      _TrainingsController.php failis createTag() funktsioon:_
@@ -71,6 +76,18 @@
 
 * **Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele**
 
-    _Lehel avaneb javascripti abil sisselogimise kast_
+    _Lehel avaneb javascripti abil sisselogimise kast._
 
-    _Treeningu lisamisel/muutmisel on mugavdatud javascripti abil select input'i, et kasutajal oleks võimalikult mugav valida oma treeningule vastavad märksõnad_
+    _Treeningu lisamisel/muutmisel on mugavdatud javascripti abil select input'i, et kasutajal oleks võimalikult mugav valida oma treeningule vastavad märksõnad._
+
+### Funktsionaalne käideldavus:
+
+***
+
+* **Autentimine**
+
+    _Kasutaja saab sisse logida/registreeruda nii facebooki kui google kontoga._
+
+* **AJAX kasutamine**
+
+    _Sisselogimisaknas käib kasutaja ja serveri vaheline suhtlus AJAX'i abil. Kuna saadame ja võtame vastu infot vähesel määral, siis kasutame selleks JSON'i._
