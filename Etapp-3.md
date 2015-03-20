@@ -68,3 +68,9 @@
 		return $usersWithTrainings;
 	}
 ```
+
+* **Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele**
+
+    _Lehel avaneb javascripti abil sisselogimise kast_
+
+    _Treeningu lisamisel/muutmisel on mugavdatud javascripti abil select input'i, et kasutajal oleks võimalikult mugav valida oma treeningule vastavad märksõnad_
