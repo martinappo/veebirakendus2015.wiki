@@ -43,3 +43,28 @@
 		return $trainingsWithUser;
 	}
 ```
+
+* **Andmebaasist agregeeritud andmete küsimine:**
+
+    _AdminController.php failis funktsioon:_
+```
+	private function getUsersWithNrOfTrainigs() {
+		$usersWithTrainings = array();
+		$usersWithTrainings = DB::select(
+			'SELECT
+				users.id,
+				users.name,
+				users.email,
+				users.fb_id,
+				users.g_id,
+				users.role,
+				COUNT(trainings.id) as training_count
+			FROM trainings
+			LEFT JOIN users
+			ON trainings.user_id=users.id
+			GROUP BY id
+		');
+
+		return $usersWithTrainings;
+	}
+```
