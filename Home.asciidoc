@@ -1,5 +1,6 @@
 ## Etapil valminud töövõtted ja kasutatud funktsionaalsused
 https://github.com/martinappo/veebirakendus2015/wiki/etapp-2[Etapp 2]
+
 https://github.com/martinappo/veebirakendus2015/wiki/etapp-3[Etapp 3]
 
 ## Projekti ülevaade
