@@ -1,4 +1,45 @@
 ## Lisatud võtted
-* Andmebaasi salvestamine: 
+* **Andmebaasi salvestamine:** 
 
-    _TrainingsController.php failis createTag funktsioonis on kasutatud puhast SQL'i._
+     _TrainingsController.php failis createTag() funktsioon:_
+```
+	private function createTag($tagName)
+	{
+		$created_at = date('Y-m-d H:i:s');
+		DB::statement('
+				INSERT INTO tags (name, created_at, updated_at) 
+				VALUES ("'.$tagName.'", "'.$created_at.'", "'.$created_at.'");
+			');
+		$id = DB::select('
+				SELECT DISTINCT id 
+				FROM tags 
+				WHERE name = "'.$tagName.'"
+			')[0]->id;
+
+		return $id;
+	}
+```
+* **Andmebaasist andmete küsimine:**
+
+     _AdminController.php failis getTrainingsWithUsers() funktsioon:_
+
+```
+	private function getTrainingsWithUsers() {
+		$trainingsWithUser = array();
+		$trainingsWithUser = DB::select(
+			'SELECT 
+				trainings.id as id, 
+				trainings.title,
+				trainings.confirmed,
+				trainings.description,
+				trainings.aadress,
+				users.id as owner_id, 
+				users.name as owner
+			FROM users
+			INNER JOIN trainings
+			ON users.id=trainings.user_id
+		');
+
+		return $trainingsWithUser;
+	}
+```
