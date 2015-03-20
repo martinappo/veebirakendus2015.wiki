@@ -93,3 +93,36 @@
     _Sisselogimisaknas käib kasutaja ja serveri vaheline suhtlus AJAX'i abil. Kuna saadame ja võtame vastu infot vähesel määral, siis kasutame selleks JSON'i._
 
     _Kõik ise kirjutatud javascript on resources/js/loginBox.js failis._
+
+* **Päringute arvu ja mahu piiramine**
+
+    _Lehe optimeerimiseks ja kiiremaks tegemiseks kasutasime järgmiseid võtteid:_
+* _Pildifailide kompressimine, vähendamine._
+* _Javascripti failide vähendamine ja konsentreerimine üheks failiks, et vähendada päringute arvu ja mahtu. Javascripti failid kokku pandud kasutades tööriista gulp._
+* _Cssi failide vähendamine ning konsentreerimine üheks failiks, samuti kasutades gulp'i._
+* _.htaccess failis määratud failide aegumistähtajad ja tüübid:_
+```
+    ExpiresActive On
+    ExpiresByType image/jpg "access 1 year"
+    ExpiresByType image/jpeg "access 1 year"
+    ExpiresByType image/gif "access 1 year"
+    ExpiresByType image/png "access 1 year"
+    ExpiresByType text/css "access 1 month"
+    ExpiresByType text/html "access 1 month"
+    ExpiresByType application/pdf "access 1 month"
+    ExpiresByType text/x-javascript "access 1 month"
+    ExpiresByType application/x-shockwave-flash "access 1 month"
+    ExpiresByType image/x-icon "access 1 year"
+    ExpiresDefault "access 1 month"
+```
+* _Google mapsi kaart laadima alles siis kui muu leht on laetud.
+
+_Enne muudatusi:_
+
+![Aeglane google desktop](https://github.com/martinappo/veebirakendus2015/blob/master/protot%C3%BC%C3%BCp/performance_poor_google_desktop.JPG)
+
+![Aeglane google mobiil](https://github.com/martinappo/veebirakendus2015/blob/master/protot%C3%BC%C3%BCp/performance_poor_google_mobile.JPG)
+
+![Aeglane pingdom](https://github.com/martinappo/veebirakendus2015/blob/master/protot%C3%BC%C3%BCp/performance_poor_pingdom.JPG)
+
+_Pärast muudatusi:_
