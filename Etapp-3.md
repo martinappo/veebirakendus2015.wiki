@@ -115,9 +115,9 @@
     ExpiresByType image/x-icon "access 1 year"
     ExpiresDefault "access 1 month"
 ```
-* _Google mapsi kaart laadima alles siis kui muu leht on laetud.
+* _Google mapsi kaart laadima alles siis kui muu leht on laetud._
 
-_Enne muudatusi:_
+Enne muudatusi:
 
 ![Aeglane google desktop](https://github.com/martinappo/veebirakendus2015/blob/master/protot%C3%BC%C3%BCp/performance_poor_google_desktop.JPG)
 
@@ -125,7 +125,7 @@ _Enne muudatusi:_
 
 ![Aeglane pingdom](https://github.com/martinappo/veebirakendus2015/blob/master/protot%C3%BC%C3%BCp/performance_poor_pingdom.JPG)
 
-_Pärast muudatusi:_
+Pärast muudatusi:
 
 ![Kiire google desktop](https://github.com/martinappo/veebirakendus2015/blob/master/protot%C3%BC%C3%BCp/performance_good_google_desktop.JPG)
 
