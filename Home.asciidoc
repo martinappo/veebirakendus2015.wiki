@@ -1,4 +1,4 @@
-## Etapil valminud funktsonaalsused ja kasutatud töövõtted
+## Etapil valminud funktsonaalsused, versiooni märkmed ja kasutatud töövõtted
 
 ### Etapp 2
 
@@ -8,7 +8,7 @@ https://github.com/martinappo/veebirakendus2015/wiki/etapp-2[Kasutatud võtted]
 
 https://github.com/martinappo/veebirakendus2015/wiki/etapp-3[Kasutatud võtted]
 
-https://github.com/martinappo/veebirakendus2015/wiki/etapp-3-funktsionaalsused[Valminud funktsionaalsused]
+https://github.com/martinappo/veebirakendus2015/wiki/etapp-3---versiooni-märkmed[Versiooni märkmed]
 
 ## Projekti ülevaade
 
