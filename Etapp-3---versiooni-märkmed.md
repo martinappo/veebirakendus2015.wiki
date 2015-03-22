@@ -19,16 +19,19 @@ _Kasutaja saab treeningut lisada järgmiste andmetega: nimetus, aadress, kirjeld
 _Sisaldab endast viimast viite registreerunud kasutajad, viimast viite lisatud treeningut ning ka kohta kommentaaride jaoks, mida veel täidetud pole._
 
 ### Treeningute list
-_Treeningud kuvatud koos üldise infoga. Treeningule vajutades saab minna seda muutma._
-_Treeningute listi sorteerimine tegemata._
+_Treeningud kuvatud koos üldise infoga. Treeningule vajutades saab minna seda muutma._  
+
+-Treeningute listi sorteerimine tegemata.
 
 ### Treeningu muutmine
-_Lisaks üldinfo muutmisele saab admin treeninguid ka kinnitada._
-_Hetkel kinnituse ära võtmine ei tööta._
+_Lisaks üldinfo muutmisele saab admin treeninguid ka kinnitada._  
+
+-Hetkel kinnituse ära võtmine ei tööta.
 
 ### Kasutajate list
-_Kuvatakse adminile kasutajad koos üldinfoga._
-_Kasutajate listi sorteerimine tegemata._
+_Kuvatakse adminile kasutajad koos üldinfoga._  
+
+-Kasutajate listi sorteerimine tegemata.
 
 ### Kasutaja muutmine
 _Admin saab kasutaja rolli muuta ning kasutajat kustutada, kuna kõik info kasutaja kohta tuleb sotsiaalmeediast siis ei näe põhjust, et admin saaks kasutaja e-maili või muud informatsiooni muuta._
