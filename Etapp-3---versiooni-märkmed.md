@@ -20,12 +20,15 @@ _Sisaldab endast viimast viite registreerunud kasutajad, viimast viite lisatud t
 
 ### Treeningute list
 _Treeningud kuvatud koos üldise infoga. Treeningule vajutades saab minna seda muutma._
+_Treeningute listi sorteerimine tegemata._
 
 ### Treeningu muutmine
 _Lisaks üldinfo muutmisele saab admin treeninguid ka kinnitada._
+_Hetkel kinnituse ära võtmine ei tööta._
 
 ### Kasutajate list
 _Kuvatakse adminile kasutajad koos üldinfoga._
+_Kasutajate listi sorteerimine tegemata._
 
 ### Kasutaja muutmine
 _Admin saab kasutaja rolli muuta ning kasutajat kustutada, kuna kõik info kasutaja kohta tuleb sotsiaalmeediast siis ei näe põhjust, et admin saaks kasutaja e-maili või muud informatsiooni muuta._
