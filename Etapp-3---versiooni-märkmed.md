@@ -1,4 +1,4 @@
-Kolmandal etapil valminud funktsionaalsuste kirjeldus. Kõik, mis oli etapiks plaanitud sai suures plaanis tehtud. Ühtegi viga parandada ei jäänud.
+Kolmandal etapil valminud funktsionaalsuste kirjeldus. Kõik, mis oli etapiks plaanitud sai suures plaanis tehtud.
 
 ## Autentimine
 
