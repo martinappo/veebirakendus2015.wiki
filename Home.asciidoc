@@ -1,7 +1,13 @@
-## Etapil valminud töövõtted ja kasutatud funktsionaalsused
-https://github.com/martinappo/veebirakendus2015/wiki/etapp-2[Etapp 2]
+## Etapil valminud funktsonaalsused ja kasutatud töövõtted
 
-https://github.com/martinappo/veebirakendus2015/wiki/etapp-3[Etapp 3]
+### Etapp 2
+
+https://github.com/martinappo/veebirakendus2015/wiki/etapp-2[Kasutatud võtted]
+
+### Etapp 3
+
+https://github.com/martinappo/veebirakendus2015/wiki/etapp-3[Kasutatud võtted]
+https://github.com/martinappo/veebirakendus2015/wiki/etapp-3-funktsionaalsused[Valminud funktsionaalsused]
 
 ## Projekti ülevaade
 
@@ -18,5 +24,4 @@ http://leiatrenn.crisp.ee/[http://leiatrenn.crisp.ee/]
 ## Projektiplaan
 
 https://github.com/martinappo/veebirakendus2015/wiki/Projektiplaan[https://github.com/martinappo/veebirakendus2015/wiki/Projektiplaan]
-
 
