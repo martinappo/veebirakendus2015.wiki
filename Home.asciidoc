@@ -7,6 +7,7 @@ https://github.com/martinappo/veebirakendus2015/wiki/etapp-2[Kasutatud võtted]
 ### Etapp 3
 
 https://github.com/martinappo/veebirakendus2015/wiki/etapp-3[Kasutatud võtted]
+
 https://github.com/martinappo/veebirakendus2015/wiki/etapp-3-funktsionaalsused[Valminud funktsionaalsused]
 
 ## Projekti ülevaade
