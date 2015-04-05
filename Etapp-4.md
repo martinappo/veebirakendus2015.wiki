@@ -1,1 +1,1 @@
-f
+Kasutatud võtted
