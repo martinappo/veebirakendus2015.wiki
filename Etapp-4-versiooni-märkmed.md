@@ -6,6 +6,8 @@ Siin on kirjas neljanda etapi uuendused.
 
 * Administraator saab treeninguid muuta, kinnitada ja kinnitusi eemaldada.
 * Saab treeninguid kustutada/kinnitada/eemaldada kinnitust mitme kaupa.
+* Administraator saab kasutajaid blokeerida ja blokeeringut eemaldada.
+* Administraator saab kasutajaid grupikaupa kustutada, blokeerida, blokeeringu eemaldada.
 
 ###Treeningud
 
