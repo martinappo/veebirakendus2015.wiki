@@ -21,3 +21,4 @@ Siin on kirjas neljanda etapi uuendused.
 
 * Ajax päringutele on lisatud laadimise indikaator.
 * Kui admin on kasutaja treeningut muutnud, tuleb kasutajale sellest teavitus.
+* Kasutaja saab end facebookist või googlest lahti siduda.
