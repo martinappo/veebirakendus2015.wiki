@@ -1,0 +1,1 @@
+Viiendal etapil kasutatud võtteid juurde ei tulnud.
