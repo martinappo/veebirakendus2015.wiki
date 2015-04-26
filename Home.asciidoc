@@ -16,6 +16,12 @@ https://github.com/martinappo/veebirakendus2015/wiki/etapp-4[Kasutatud võtted]
 
 https://github.com/martinappo/veebirakendus2015/wiki/Etapp-4-versiooni-märkmed[Versiooni märkmed]
 
+### Etapp 5
+
+https://github.com/martinappo/veebirakendus2015/wiki/etapp-5[Kasutatud võtted]
+
+https://github.com/martinappo/veebirakendus2015/wiki/Etapp-5-versiooni-märkmed[Versiooni märkmed]
+
 ## Projekti ülevaade
 
 https://github.com/martinappo/veebirakendus2015/wiki/N%C3%B5uded-ja-eesm%C3%A4rgid[https://github.com/martinappo/veebirakendus2015/wiki/N%C3%B5uded-ja-eesm%C3%A4rgid]
