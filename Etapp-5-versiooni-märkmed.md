@@ -5,6 +5,7 @@ Siin on kirjas viienda etapi uuendused.
 ###Admin
 
 * Administraator saab kasutaja blokeerimisel lisada blokeerimise lõpu ja põhjuse.
+    + Kasutajale saadetakse vastavasisuline teavitus
 
 * Administraator saab sorteerida kasutajate listi järgmiste parameetrite järgi:
     + Nime
