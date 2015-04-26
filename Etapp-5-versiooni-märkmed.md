@@ -4,6 +4,8 @@ Siin on kirjas viienda etapi uuendused.
 
 ###Admin
 
+* Administraator saab kasutaja blokeerimisel lisada blokeerimise lõpu ja põhjuse.
+
 * Administraator saab sorteerida kasutajate listi järgmiste parameetrite järgi:
     + Nime
     + E-maili
@@ -11,6 +13,8 @@ Siin on kirjas viienda etapi uuendused.
     + Treeningute arvu
     + Lugemata teadete
     + Blokeeritud või mitte
+    + Blokeeringu lõpp
+    + Blokeeringu põhjus
 
 * Administraator saab sorteerida treeningute listi järgmiste parameetrite järgi:
     + Nime
